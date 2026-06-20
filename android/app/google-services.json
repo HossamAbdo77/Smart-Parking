@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1029819166910",
+    "project_id": "know-your-spot-802d7",
+    "storage_bucket": "know-your-spot-802d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029819166910:android:859d74e23d6d17e99e2eef",
+        "android_client_info": {
+          "package_name": "com.example.know_your_spot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1029819166910-8qvrrpppbef2fta9c53kg0hctbg5p866.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgkkrOKph1FwLf5C4Y4vFlRW64E_usPwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1029819166910-8qvrrpppbef2fta9c53kg0hctbg5p866.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1029819166910-jfmqev8016506q01rg1fs1frii0dsk7u.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.knowYourSpot"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
